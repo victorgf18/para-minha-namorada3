@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Día de San Valentín</title>
+
+    <style>
+        body{
+            background-color: red;
+        }
+
+        .painel{   
+            margin: auto;
+            background-color: white;
+            width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            text-align: center;
+            padding-top: 50px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        #Si{
+height: 40px;
+width: 60px;
+background-color: red;
+border: 2px solid white;
+border-radius: 10px;
+color: white;
+margin-left: -50px;
+        }
+        #No{
+            position:absolute;
+height: 40px;
+width: 60px;
+background-color: red;
+border: 2px solid white;
+border-radius: 10px;
+color: white;
+margin-left: 10px;
+        }
+    </style>
+
+</head>
+<body>
+    
+
+<div class="painel">
+
+<h1>Feliz Día de San Valentín</h1>
+
+<img src="https://gifman.net/wp-content/uploads/2019/06/ursinho-fofo-apaixonado.gif" alt="">
+
+<h2>¿Enis quieres ser mi San Valentin?
+</h2>
+
+<a href="https://www.youtube.com/watch?v=oRvND-r57Us"><button id="Si">Si!</button></a>
+<button onmouseover="fuja()" id="No">No!</button>
+
+
+
+</div>
+
+
+<script>
+    function fuja(){
+            var botaoNo = document.getElementById("No")
+
+            var larguraJanela = window.innerWidth;
+            var alturaJanela = window.innerHeight;
+
+            var maxX = larguraJanela - botaoNo.offsetWidth;
+            var maxY = alturaJanela - botaoNo.offsetHeight;
+
+            var aleatorioX = Math.floor(Math.random() * maxX);
+            var aleatorioY = Math.floor(Math.random() * maxY);
+
+            botaoNo.style,left = aleatorioX + "px";
+            botaoNo.style.top = aleatorioY + "px";
+    }
+</script>
+
+</body>
+</html>
